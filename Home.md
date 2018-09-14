@@ -55,3 +55,8 @@ Final module is “products” which are present in the home page and also in th
 7)   Sign up page:
 
  ![Sign up page](https://github.com/Dileep1111/Web_Lab_Assignmen_1/blob/master/Source/ScreenShots/Screen%20Shot%202018-09-12%20at%2011.40.49%20PM.png?raw=true)
+
+8) Cart:
+
+![Cart:](https://github.com/Dileep1111/Web_Lab_Assignmen_1/blob/master/Source/ScreenShots/Screen%20Shot%202018-09-12%20at%2011.41.45%20PM.png?raw=true)
+
