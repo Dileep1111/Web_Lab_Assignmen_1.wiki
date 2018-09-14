@@ -60,3 +60,26 @@ Final module is “products” which are present in the home page and also in th
 
 ![Cart:](https://github.com/Dileep1111/Web_Lab_Assignmen_1/blob/master/Source/ScreenShots/Screen%20Shot%202018-09-12%20at%2011.41.45%20PM.png?raw=true)
 
+9) Product details and description:  
+
+![Product details and description.](https://github.com/Dileep1111/Web_Lab_Assignmen_1/blob/master/Source/ScreenShots/Screen%20Shot%202018-09-12%20at%2011.42.56%20PM.png?raw=true)
+
+10).    Images Responsive to window size:
+
+ Normal size or desktop size:
+
+
+![Normal size or desktop size](https://github.com/Dileep1111/Web_Lab_Assignmen_1/blob/master/Source/ScreenShots/Screen%20Shot%202018-09-12%20at%2011.46.01%20PM.png?raw=true) 
+
+Half the window size:
+
+
+![Half the window size](https://github.com/Dileep1111/Web_Lab_Assignmen_1/blob/master/Source/ScreenShots/Screen%20Shot%202018-09-12%20at%2011.47.13%20PM.png?raw=true)
+
+
+mobile size:
+
+![Mobile Size:](https://github.com/Dileep1111/Web_Lab_Assignmen_1/blob/master/Source/ScreenShots/Screen%20Shot%202018-09-13%20at%208.24.45%20AM.png?raw=true)
+
+
+
