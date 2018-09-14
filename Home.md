@@ -30,3 +30,17 @@ Final module is “products” which are present in the home page and also in th
 
 1)	Login.
 ![Home page](https://github.com/Dileep1111/Web_Lab_Assignmen_1/blob/master/Source/ScreenShots/Screen%20Shot%202018-09-12%20at%2011.27.27%20PM.png?raw=true)
+
+2)	Responsive First page and Hamburger.
+
+![Responsive first page](https://github.com/Dileep1111/Web_Lab_Assignmen_1/blob/master/Source/ScreenShots/Screen%20Shot%202018-09-12%20at%2011.35.51%20PM.png?raw=true)
+
+3)     Hamburger
+
+![Hamburger](https://github.com/Dileep1111/Web_Lab_Assignmen_1/blob/master/Source/ScreenShots/Screen%20Shot%202018-09-12%20at%2011.35.34%20PM.png?raw=true)
+
+4)      Men’s section:
+
+![Mens Section](https://github.com/Dileep1111/Web_Lab_Assignmen_1/blob/master/Source/ScreenShots/Screen%20Shot%202018-09-12%20at%2011.38.06%20PM.png?raw=true)
+
+![Mens Section 1](https://github.com/Dileep1111/Web_Lab_Assignmen_1/blob/master/Source/ScreenShots/Screen%20Shot%202018-09-12%20at%2011.38.38%20PM.png?raw=true)
